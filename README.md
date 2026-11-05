@@ -47,3 +47,11 @@ Os campos de texto respondem visualmente às interações do utilizador para dar
 ## Tela de login - /Aula12html/login.html
 ## Tela de Perfil - javaScriptSixSeven
 ## Tela de Consulta - /Aula16_Rhamom/consulta.html
+
+
+# Links Figma 
+## Tela de login - https://www.figma.com/design/kKF4wuLSbsgGtrrqA2QZep/Login?t=8jLgclfxqXSYDIE7-0
+
+## Tela de Perfil - https://www.figma.com/design/o19mKgGGrNbHd2oNWAIRYU/Tela-de-perfil.?t=8jLgclfxqXSYDIE7-0
+
+## Tela de Consulta - https://www.figma.com/design/nZsvk6tDYzCKvUFknsrUYr/Consulta?t=8jLgclfxqXSYDIE7-0 
