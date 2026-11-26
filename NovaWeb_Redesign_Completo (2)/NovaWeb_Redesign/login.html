@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Acesse o painel administrativo NovaWeb.">
+  <title>Entrar | NovaWeb</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/dados.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body class="login-page" data-page="login">
+  <main class="login-layout">
+    <section class="login-showcase">
+      <a class="brand brand-light" href="index.html"><span class="brand-mark">N</span><span>nova<span class="brand-thin">web</span></span></a>
+      <div class="showcase-copy">
+        <span class="eyebrow">GESTÃO INTELIGENTE</span>
+        <h1>Seu trabalho.<br>Mais organizado.</h1>
+        <p>Uma plataforma simples para acompanhar pessoas, informações e atividades em um só lugar.</p>
+      </div>
+      <div class="showcase-bottom"><span class="status-dot"></span> Plataforma demonstrativa <span class="showcase-line"></span> SA02</div>
+    </section>
+
+    <section class="login-area">
+      <div class="login-card">
+        <a class="brand brand-mobile" href="index.html"><span class="brand-mark">N</span><span>nova<span class="brand-thin">web</span></span></a>
+        <span class="eyebrow">BEM-VINDO DE VOLTA</span>
+        <h2>Acesse sua conta</h2>
+        <p class="muted intro">Entre com seus dados para continuar.</p>
+        <form id="form-login" class="form-stack">
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@exemplo.com" autocomplete="username" required>
+          </div>
+          <div class="field">
+            <div class="field-heading"><label for="senha">Senha</label><button type="button" class="text-button" id="alternar-senha">Mostrar</button></div>
+            <input type="password" id="senha" name="senha" placeholder="Digite sua senha" autocomplete="current-password" minlength="6" required>
+          </div>
+          <div class="login-options">
+            <label class="check-line"><input type="checkbox" id="lembrar-email"><span>Manter e-mail salvo</span></label>
+            <button type="button" class="text-button" id="recuperar-senha">Esqueci a senha</button>
+          </div>
+          <p class="form-message" id="mensagem-login" role="status" aria-live="polite"></p>
+          <button type="submit" class="button button-primary button-full">Entrar no painel <span>→</span></button>
+        </form>
+        <div class="demo-note"><strong>Ambiente de demonstração</strong><p>Use um e-mail válido e uma senha com pelo menos 6 caracteres. Os dados ficam neste navegador.</p></div>
+        <footer class="login-footer">© 2026 NovaWeb <span>•</span> Projeto acadêmico</footer>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

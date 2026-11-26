@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Edite suas informações pessoais no NovaWeb.">
+  <title>Meu perfil | NovaWeb</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/dados.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body class="app-page" data-page="perfil">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand brand-light" href="painel.html"><span class="brand-mark">N</span><span>nova<span class="brand-thin">web</span></span></a>
+      <span class="sidebar-label">MENU PRINCIPAL</span>
+      <nav class="side-nav">
+        <a class="nav-link" href="painel.html"><span class="nav-icon">▦</span> Visão geral</a>
+        <a class="nav-link" href="consulta.html"><span class="nav-icon">♙</span> Usuários</a>
+        <a class="nav-link active" href="perfil.html"><span class="nav-icon">◉</span> Meu perfil</a>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><div><strong>Sistema online</strong><small>Armazenamento local</small></div></div>
+    </aside>
+    <div class="app-main">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">N</span> novaweb</div><div class="breadcrumb">Workspace <span>/</span> <strong>Meu perfil</strong></div><div class="top-user"><div class="top-avatar" id="avatar-superior">NW</div><div><strong id="nome-superior">Administrador</strong><small id="email-superior">Conta demonstrativa</small></div><a href="login.html" id="link-sair" class="logout-link">Sair ↗</a></div></header>
+      <main class="page-content">
+        <section class="page-heading"><div><span class="eyebrow">CONFIGURAÇÕES DA CONTA</span><h1>Meu perfil</h1><p class="muted">Atualize suas informações pessoais e profissionais.</p></div><a class="button button-outline" href="painel.html">← Voltar ao painel</a></section>
+        <div class="profile-layout">
+          <aside class="surface profile-summary"><div class="profile-avatar" id="resumo-avatar">NW</div><span class="profile-label">PERFIL DO USUÁRIO</span><h2 id="resumo-nome">Administrador</h2><p id="resumo-email">Conta demonstrativa</p><span class="status-pill active">● Conta ativa</span><div class="summary-divider"></div><div class="summary-info"><span>Identificador</span><strong id="resumo-id">NW-ADM-001</strong></div><div class="summary-info"><span>Nível de acesso</span><strong>Administrador</strong></div><div class="summary-info"><span>Ambiente</span><strong>Local / demonstração</strong></div></aside>
+          <section class="surface profile-form-surface">
+            <div class="section-heading"><div><h2>Informações pessoais</h2><p>Os campos abaixo podem ser atualizados a qualquer momento.</p></div></div>
+            <form id="form-perfil" class="profile-form">
+              <div class="field"><label for="perfil-id">Identificador</label><input type="text" id="perfil-id" value="NW-ADM-001" readonly></div>
+              <div class="field"><label for="perfil-acesso">Nível de acesso</label><input type="text" id="perfil-acesso" value="Administrador" disabled></div>
+              <div class="field"><label for="perfil-nome">Nome completo</label><input type="text" id="perfil-nome" name="nome" placeholder="Seu nome completo" minlength="3" required></div>
+              <div class="field"><label for="perfil-email">E-mail</label><input type="email" id="perfil-email" name="email" placeholder="voce@exemplo.com" required></div>
+              <div class="field"><label for="perfil-cpf">CPF</label><input type="text" id="perfil-cpf" name="cpf" placeholder="000.000.000-00" maxlength="14" required></div>
+              <div class="field"><label for="perfil-nascimento">Data de nascimento</label><input type="date" id="perfil-nascimento" name="nascimento" required></div>
+              <div class="field"><label for="perfil-tipo">Tipo de usuário</label><select id="perfil-tipo" name="tipo" required><option value="">Selecione</option><option>Administrador</option><option>Funcionário</option><option>Cliente</option></select></div>
+              <div class="field"><label for="perfil-estado">Estado</label><select id="perfil-estado" name="estado" required><option value="">Selecione</option><option value="SP">São Paulo</option><option value="PR">Paraná</option><option value="SC">Santa Catarina</option><option value="RS">Rio Grande do Sul</option><option value="MG">Minas Gerais</option><option value="RJ">Rio de Janeiro</option><option value="GO">Goiás</option><option value="BA">Bahia</option></select></div>
+              <div class="field"><label for="perfil-telefone">Telefone</label><input type="tel" id="perfil-telefone" name="telefone" placeholder="(00) 00000-0000" maxlength="15"></div>
+              <div class="field"><label for="perfil-area">Área de atuação</label><select id="perfil-area" name="area" required><option value="">Selecione</option><option>Administração</option><option>Atendimento</option><option>Desenvolvimento</option><option>Design</option><option>Operações</option></select></div>
+              <fieldset class="option-group"><legend>Modelo de trabalho</legend><div class="option-list"><label class="radio-line"><input type="radio" name="modelo" value="Presencial" required> Presencial</label><label class="radio-line"><input type="radio" name="modelo" value="Híbrido"> Híbrido</label><label class="radio-line"><input type="radio" name="modelo" value="Remoto"> Remoto</label></div></fieldset>
+              <fieldset class="option-group"><legend>Áreas de interesse</legend><div class="option-list interests"><label class="check-line"><input type="checkbox" name="interesses" value="Desenvolvimento web"> Desenvolvimento web</label><label class="check-line"><input type="checkbox" name="interesses" value="Design e interface"> Design e interface</label><label class="check-line"><input type="checkbox" name="interesses" value="Gestão de projetos"> Gestão de projetos</label><label class="check-line"><input type="checkbox" name="interesses" value="Dados e relatórios"> Dados e relatórios</label></div></fieldset>
+              <div class="field form-wide"><label for="perfil-bio">Sobre você</label><textarea id="perfil-bio" name="bio" rows="4" minlength="15" placeholder="Conte um pouco sobre sua experiência e seus objetivos." required></textarea><small class="field-help">Escreva pelo menos 15 caracteres.</small></div>
+              <p class="form-message form-wide" id="mensagem-perfil" role="status" aria-live="polite"></p>
+              <div class="editor-actions form-wide"><button type="reset" class="button button-outline">Limpar campos</button><button type="submit" class="button button-primary">Salvar alterações</button></div>
+            </form>
+          </section>
+        </div>
+        <footer class="app-footer"><span>NovaWeb · Sistema administrativo</span><span>Projeto acadêmico · Dados fictícios</span></footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

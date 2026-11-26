@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Consulte e gerencie os usuários do NovaWeb.">
+  <title>Usuários | NovaWeb</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/dados.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body class="app-page" data-page="consulta">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand brand-light" href="painel.html"><span class="brand-mark">N</span><span>nova<span class="brand-thin">web</span></span></a>
+      <span class="sidebar-label">MENU PRINCIPAL</span>
+      <nav class="side-nav">
+        <a class="nav-link" href="painel.html"><span class="nav-icon">▦</span> Visão geral</a>
+        <a class="nav-link active" href="consulta.html"><span class="nav-icon">♙</span> Usuários</a>
+        <a class="nav-link" href="perfil.html"><span class="nav-icon">◉</span> Meu perfil</a>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><div><strong>Sistema online</strong><small>Armazenamento local</small></div></div>
+    </aside>
+    <div class="app-main">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">N</span> novaweb</div><div class="breadcrumb">Workspace <span>/</span> <strong>Usuários</strong></div><div class="top-user"><div class="top-avatar" id="avatar-superior">NW</div><div><strong id="nome-superior">Administrador</strong><small id="email-superior">Conta demonstrativa</small></div><a href="login.html" id="link-sair" class="logout-link">Sair ↗</a></div></header>
+      <main class="page-content">
+        <section class="page-heading"><div><span class="eyebrow">GESTÃO DA EQUIPE</span><h1>Usuários</h1><p class="muted">Gerencie os acessos e mantenha os cadastros atualizados.</p></div><button type="button" class="button button-primary" id="novo-usuario">＋ Adicionar usuário</button></section>
+        <section class="surface users-surface">
+          <div class="section-heading"><div><h2>Todos os usuários</h2><p id="contador-usuarios">Carregando registros...</p></div><button type="button" class="button button-outline" id="exportar-csv">↓ Exportar CSV</button></div>
+          <div class="filters-row">
+            <div class="field search-field"><label for="pesquisa-usuario">Pesquisar usuário</label><div class="input-with-icon"><span>⌕</span><input type="search" id="pesquisa-usuario" placeholder="Nome, e-mail ou cargo..."></div></div>
+            <div class="field status-field"><label for="filtro-status">Filtrar por status</label><select id="filtro-status"><option value="todos">Todos os status</option><option value="Ativo">Ativos</option><option value="Pendente">Pendentes</option><option value="Inativo">Inativos</option></select></div>
+          </div>
+          <div class="table-wrap"><table class="data-table users-table"><thead><tr><th>ID</th><th>NOME</th><th>E-MAIL</th><th>CARGO</th><th>STATUS</th><th>AÇÃO</th></tr></thead><tbody id="linhas-usuarios"></tbody></table><div class="empty-state" id="estado-vazio" hidden><span>⌕</span><strong>Nenhum resultado encontrado</strong><p>Tente alterar os termos da pesquisa ou o filtro.</p></div></div>
+        </section>
+
+        <section class="surface editor-surface" id="area-formulario">
+          <div class="section-heading"><div><h2 id="titulo-form-usuario">Adicionar usuário</h2><p id="descricao-form-usuario">Preencha os campos para criar um novo cadastro.</p></div><span class="form-tag">CADASTRO</span></div>
+          <form id="form-usuario" class="editor-form">
+            <div class="field"><label for="usuario-id">Identificador</label><input type="text" id="usuario-id" value="Gerado automaticamente" readonly></div>
+            <div class="field"><label for="usuario-nome">Nome completo</label><input type="text" id="usuario-nome" name="nome" placeholder="Ex.: Ana Souza" minlength="3" required></div>
+            <div class="field"><label for="usuario-email">E-mail</label><input type="email" id="usuario-email" name="email" placeholder="ana@empresa.com" required></div>
+            <div class="field"><label for="usuario-telefone">Telefone</label><input type="tel" id="usuario-telefone" name="telefone" placeholder="(00) 00000-0000" maxlength="15"></div>
+            <div class="field"><label for="usuario-cargo">Cargo</label><select id="usuario-cargo" name="cargo" required><option value="">Selecione</option><option>Administrador</option><option>Desenvolvedor</option><option>Designer</option><option>Analista</option><option>Atendimento</option><option>Gerente</option></select></div>
+            <div class="field"><label for="usuario-status">Status</label><select id="usuario-status" name="status" required><option>Ativo</option><option>Pendente</option><option>Inativo</option></select></div>
+            <p class="form-message form-wide" id="mensagem-usuario" role="status" aria-live="polite"></p>
+            <div class="editor-actions form-wide"><button type="button" class="button button-outline" id="limpar-formulario">Limpar campos</button><div><button type="button" class="button button-danger" id="excluir-usuario" disabled>Excluir</button><button type="submit" class="button button-primary" id="salvar-usuario">Salvar usuário</button></div></div>
+          </form>
+        </section>
+        <footer class="app-footer"><span>NovaWeb · Sistema administrativo</span><span>Projeto acadêmico · Dados fictícios</span></footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Painel geral do NovaWeb.">
+  <title>Painel | NovaWeb</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/dados.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body class="app-page" data-page="painel">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand brand-light" href="painel.html"><span class="brand-mark">N</span><span>nova<span class="brand-thin">web</span></span></a>
+      <span class="sidebar-label">MENU PRINCIPAL</span>
+      <nav class="side-nav">
+        <a class="nav-link active" href="painel.html"><span class="nav-icon">▦</span> Visão geral</a>
+        <a class="nav-link" href="consulta.html"><span class="nav-icon">♙</span> Usuários</a>
+        <a class="nav-link" href="perfil.html"><span class="nav-icon">◉</span> Meu perfil</a>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><div><strong>Sistema online</strong><small>Armazenamento local</small></div></div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">N</span> novaweb</div>
+        <div class="breadcrumb">Workspace <span>/</span> <strong>Visão geral</strong></div>
+        <div class="top-user"><div class="top-avatar" id="avatar-superior">NW</div><div><strong id="nome-superior">Administrador</strong><small id="email-superior">Conta demonstrativa</small></div><a href="login.html" id="link-sair" class="logout-link">Sair ↗</a></div>
+      </header>
+
+      <main class="page-content">
+        <section class="page-heading">
+          <div><span class="eyebrow">CENTRAL DE CONTROLE</span><h1>Visão geral</h1><p class="muted" id="mensagem-boas-vindas">Acompanhe os dados e a atividade da sua equipe.</p></div>
+          <a class="button button-primary" href="consulta.html?novo=1">＋ Novo usuário</a>
+        </section>
+
+        <section class="stats-grid" aria-label="Indicadores">
+          <article class="stat-card"><div class="stat-top"><span>Total de usuários</span><span class="stat-icon purple">♙</span></div><strong id="total-usuarios">0</strong><small>Registros cadastrados</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Contas ativas</span><span class="stat-icon green">✓</span></div><strong id="total-ativos">0</strong><small>Usuários em atividade</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Pendências</span><span class="stat-icon orange">◷</span></div><strong id="total-pendentes">0</strong><small>Contas para revisão</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Cargos diferentes</span><span class="stat-icon blue">▤</span></div><strong id="total-cargos">0</strong><small>Funções na equipe</small></article>
+        </section>
+
+        <div class="dashboard-grid">
+          <section class="surface recent-panel">
+            <div class="section-heading"><div><h2>Usuários recentes</h2><p>Confira os últimos registros adicionados.</p></div><a class="inline-link" href="consulta.html">Ver todos →</a></div>
+            <div class="table-wrap"><table class="data-table"><thead><tr><th>USUÁRIO</th><th>CARGO</th><th>STATUS</th></tr></thead><tbody id="usuarios-recentes"><tr><td colspan="3">Carregando...</td></tr></tbody></table></div>
+          </section>
+          <section class="surface shortcuts">
+            <div class="section-heading"><div><h2>Atalhos</h2><p>Ações rápidas do sistema.</p></div></div>
+            <a class="shortcut" href="consulta.html?novo=1"><span class="shortcut-icon">＋</span><span><strong>Cadastrar usuário</strong><small>Adicionar pessoa à equipe</small></span><b>→</b></a>
+            <a class="shortcut" href="consulta.html"><span class="shortcut-icon">⌕</span><span><strong>Consultar usuários</strong><small>Pesquisar e editar registros</small></span><b>→</b></a>
+            <a class="shortcut" href="perfil.html"><span class="shortcut-icon">◉</span><span><strong>Meu perfil</strong><small>Atualizar seus dados</small></span><b>→</b></a>
+          </section>
+        </div>
+        <footer class="app-footer"><span>NovaWeb · Sistema administrativo</span><span>Projeto acadêmico · Dados fictícios</span></footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
